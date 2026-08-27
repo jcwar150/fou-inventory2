@@ -1,5 +1,3 @@
-const fetch = require("node-fetch");
-
 async function enviarNotificacion(mensaje) {
   try {
     const response = await fetch("https://api.onesignal.com/notifications", {
@@ -24,3 +22,4 @@ async function enviarNotificacion(mensaje) {
 }
 
 module.exports = { enviarNotificacion };
+
