@@ -65,5 +65,13 @@ app.listen(process.env.PORT || 3000, () => {
   console.log('Servidor corriendo...');
 });
 
+const { enviarNotificacion } = require("./services/onesignalService");
+
+// Ruta de prueba
+app.get("/test-notificacion", async (req, res) => {
+  await enviarNotificacion("Prueba de stock mínimo desde backend");
+  res.send("Notificación de prueba enviada");
+});
+
 
 
